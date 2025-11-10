@@ -1,0 +1,30 @@
+<div class="hole-cards">
+          <img
+          src="./playing-cards-master/clubs_A.png"
+            alt="Ace of Clubs"
+            class="playing-card"
+          />
+          <img
+            src="./playing-cards-master/hearts_A.png"
+            alt="Ace of Hearts"
+            class="playing-card"
+            />
+          </div>
+
+
+
+          <img
+            src="playing-cards-master/clubs_5.png"
+            alt="Card"
+            class="runout-card"
+            id="turn-card"
+          />
+
+                    <img
+            src="playing-cards-master/clubs_5.png"
+            alt="Card"
+            class="runout-card"
+            id="turn-card"
+          />
+
+

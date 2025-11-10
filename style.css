@@ -1,0 +1,319 @@
+/* General Styles */
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+
+/* Poker Table Styles */
+.poker-table {
+  width: 800px;
+  height: 400px;
+  background-color: #156315;
+  border-radius: 200px;
+  position: relative; /* Ensure positioning context */
+  border: 30px solid #5c3a21;
+  box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.3);
+  top: -86px;
+}
+
+.table-rim {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 180px;
+}
+
+/* Seat Styles */
+.seat {
+  width: 80px;
+  height: 80px;
+  background-color: #333;
+  border-radius: 50%;
+  position: absolute;
+  border: 3px solid #666;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.seat:hover {
+  background-color: #444;
+}
+
+.seat-1 {
+  bottom: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.seat-2,
+.seat-3 {
+  left: -20px;
+}
+
+.seat-2 {
+  bottom: 40px;
+}
+
+.seat-3 {
+  top: 40px;
+}
+
+.seat-4 {
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.seat-5,
+.seat-6 {
+  right: -20px;
+}
+
+.seat-5 {
+  top: 40px;
+}
+
+.seat-6 {
+  bottom: 40px;
+}
+
+/*Blind Styles */
+.blind-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: fit-content;
+}
+
+.small-blind-container {
+  left: 11%;
+  bottom: 2%;
+}
+
+.big-blind-container {
+  left: 10%;
+  bottom: 43%;
+}
+
+.blind-chip {
+  width: 40px;
+  height: 40px;
+  display: flex;
+}
+
+.blind-text {
+  color: white;
+}
+
+/* Dealer Button Styles */
+.btn-chip {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(145deg, #ffffff, #e6e6e6);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+  border: 2px solid #999;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  user-select: none;
+  position: absolute;
+}
+
+.btn-chip:hover {
+  background: linear-gradient(145deg, #e6e6e6, #ffffff);
+}
+
+/* Button positioning */
+.UTG,
+.BTN {
+  left: 53%;
+}
+
+.SB,
+.CO {
+  bottom: 20%;
+}
+
+.HJ,
+.CO {
+  left: 12%;
+}
+
+.UTG {
+  bottom: 78%;
+} 
+
+.HJ {
+  bottom: 64%;
+}
+
+.BTN {
+  bottom: 15%;
+}
+
+.SB {
+  left: 82%;
+}
+
+/* Playing Card Styles */
+.hole-cards {
+  display: flex;
+  gap: 2px;
+}
+
+.playing-card {
+  width: 60px;
+  height: 80px;
+  transform: translate(0, -10%);
+}
+
+.runout-card {
+  width: 75px;
+  height: 105px;
+}
+
+/* Button Styles */
+.buttons-bar {
+  position: fixed;
+  bottom: 20px;
+  right: 2%;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.buttons-bar > div {
+  border-radius: 3px;
+  cursor: pointer;
+  text-align: center;
+  flex: 1 0 25%;
+  height: 28px;
+  margin: 3px;
+}
+
+.spacer {
+  background-color: transparent;
+}
+
+.button {
+  padding-top: 11px;
+  color: #007bff;
+  background-color: lightblue;
+}
+
+.card-grid-button {
+  border: none;
+  margin-top: 5px;
+}
+
+.button:hover,  
+.card-grid-button:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+.runout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 150px;
+}
+
+.flop,
+.turn,
+.river {
+  display: flex;
+  gap: 2px;
+}
+
+.flop {
+  width: fit-content;
+  height: 110px;
+}
+
+.turn,
+.river {
+  width: 75px;
+  height: 110px;
+}
+
+.turn {
+  margin: 0 1px 0 3px;
+}
+
+.river {
+  margin-left: 1px;
+}
+
+/* Card grid Styles */
+.popup {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(13, 1fr);
+  gap: 5px;
+}
+
+.grid button {
+  cursor: pointer;
+}
+
+.grid img {
+  width: 50px;
+  height: 70px;
+  border: 2px solid transparent;
+}
+
+.selected {
+  border: 2px solid blue;
+}
+
+/* Radio button styles */
+.container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 20px auto 10px;
+}
+
+.radio-container {
+  background-color: lightblue;
+  width: 30vw;
+  margin: 10px auto;
+  border-radius: 3px;
+  padding: 10px;
+}
+
+.radio-labels {
+  margin: 5px 0 -15px;
+}
+
+.greyed-out {
+  opacity: 0.1;
+}

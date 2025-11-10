@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Electron Quick Start</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="poker-table">
+      <div class="runout">
+        <div class="flop" id="flop"></div>
+        <div class="turn" id="turn"></div>
+        <div class="river" id="river"></div>
+      </div>
+      <div class="table-rim"></div>
+      <div class="seat seat-1" id="seat-1">
+        <div class="hole-cards" id="hole-cards"></div>
+      </div>
+      <div class="seat seat-2" id="seat-2" original-id="seat-2">
+        <div class="hole-cards" id="hole-cards"></div>
+      </div>
+      <div class="seat seat-3" id="seat-3" original-id="seat-3">
+        <div class="hole-cards" id="hole-cards"></div>
+      </div>
+      <div class="seat seat-4" id="seat-4" original-id="seat-4">
+        <div class="hole-cards" id="hole-cards"></div>
+      </div>
+      <div class="seat seat-5" id="seat-5" original-id="seat-5">
+        <div class="hole-cards" id="hole-cards"></div>
+      </div>
+      <div class="seat seat-6" id="seat-6" original-id="seat-6">
+        <div class="hole-cards" id="hole-cards"></div>
+      </div>
+      <div class="btn-chip BTN" id="btn-chip">BTN</div>
+      <div class="blind-container big-blind-container" id="big-blind">
+        <img
+          src="poker-chip.png"
+          alt="Poker Chip"
+          class="big-blind blind-chip"
+          id="big-blind-chip"
+        />
+        <div class="blind-text">1 BB</div>
+      </div>
+      <div class="blind-container small-blind-container" id="small-blind">
+        <img
+          src="poker-chip.png"
+          alt="Poker Chip"
+          class="small-blind blind-chip"
+          id="small-blind-chip"
+        />
+        <div class="blind-text">0.5 BB</div>
+      </div>
+    </div>
+
+    <div class="buttons-bar">
+
+      <div class="spacer"></div>
+      <div class="spacer"></div>
+      <div class="button" id="river-button">Random River</div>
+      <div class="spacer"></div>
+      <div class="spacer"></div>
+      <div class="button" id="turn-button">Random Turn</div>
+      <div class="button" id="chooseCards">Choose Cards</div>
+      <div class="button" id="deal-button">Random Cards</div>
+      <div class="button" id="flop-button">Random Flop</div>
+
+      
+      
+
+    </div>
+    <div id="cardPopup" class="popup">
+      <h3>Select Cards</h3>
+      <div class="grid" id="cardGrid"></div>
+      <div class="radio-container">
+        <div class="radio-labels">Hero Position</div>
+        <div id="heroPositionsContainer" class="container"></div>
+        <div class="radio-labels">Villain Position</div>
+        <div id="villainPositionsContainer" class="container"></div>
+      </div>
+      <button class="card-grid-button" onclick="closePopup()">Close</button>
+      <button class="card-grid-button" onclick="applyChosenHand()">
+        Apply
+      </button>
+    </div>
+    <!-- <div id="flopPopup" class="popup">
+      <h3>Select Cards</h3>
+      <div class="grid" id="cardGrid"></div>
+      <button class="card-grid-button" button>>Close</button>
+      <button class="card-grid-button" id="popupClose" onclick="applyChosenHand()">
+        Apply
+      </button>
+    </div> -->
+    <!-- <script>
+      document.getElementById("popupClose").addEventListener("click", () => {
+        closePopup("cardPopup");
+      })
+    </script> -->
+    <script src="renderer.js"></script>
+    <script src="card-grid.js"></script>
+    <script src="mutation.js"></script>
+  </body>
+</html>
