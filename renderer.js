@@ -656,6 +656,7 @@ function getVillainPosition(heroPosition) {
 //position btn
 const positionBTN = (position) => {
   chipBTN.classList.replace(chipBTN.classList[1], position);
+  console.log(chipBTN.classList);
 };
 
 const resetDeck = () => {

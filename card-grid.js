@@ -18,9 +18,13 @@ let selectedCards = []; // Array to hold selected card names
 
 function generateCardGrid(elementId) {
   // Clear the selectedCards array
+  
   selectedCards = [];
   const grid = document.getElementById(elementId);
 
+  if (grid.children.length > 0) {
+    return
+  }
   if (!grid) {
     console.error(`Element with ID ${elementId} not found.`);
     return;
@@ -189,6 +193,4 @@ const selectCard = (card) => {
 document
   .getElementById("chooseCards")
   .addEventListener("click", () => openPopup("cardPopup"));
-  document.getElementById("choose-flop").addEventListener("click", () => {
-    window.alert("how on earth do i make this button work?");
-  });
+ 
